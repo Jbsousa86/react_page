@@ -1,0 +1,13 @@
+.titulo{
+    color:#3f3d56;
+    text-align: center;
+    position: relative;
+}
+.conteiner a{
+    text-decoration: none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 10px;
+    
+}
